@@ -23,3 +23,7 @@ The AI Productivity Assistant is a web application designed to help professional
 
 ## Responsible AI
 Users should always review AI-generated content before using or sharing it.
+
+## Live Demo
+AI-Workmate application:
+https://ai-workmate-48.lovable.app 
